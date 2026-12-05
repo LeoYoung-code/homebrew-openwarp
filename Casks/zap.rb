@@ -1,6 +1,6 @@
 cask "zap" do
-  version "2026.12.05.0344"
-  sha256 "c1d5c64a594da352f6cd1f48a9f6e02bf425d76e016786531e90e7e15931004c"
+  version "2026.12.05.1810"
+  sha256 "b8bfda8677554020d42e7eb9752a9ec249e56856dad7540cf6e582da762cca7b"
 
   url "https://github.com/LeoYoung-code/warp/releases/download/v#{version}/Zap-arm64.dmg"
   name "Zap"
