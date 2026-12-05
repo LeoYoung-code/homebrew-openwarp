@@ -1,6 +1,6 @@
 cask "zap" do
-  version "2026.12.04.1"
-  sha256 "8b9137e536697bc837df0952091bb806a79cfcc15a5acf61d981bb88d847428a"
+  version "2026.12.05.0344"
+  sha256 "c1d5c64a594da352f6cd1f48a9f6e02bf425d76e016786531e90e7e15931004c"
 
   url "https://github.com/LeoYoung-code/warp/releases/download/v#{version}/Zap-arm64.dmg"
   name "Zap"
@@ -8,7 +8,6 @@ cask "zap" do
   homepage "https://github.com/LeoYoung-code/warp"
 
   depends_on arch: :arm64
-  depends_on :macos
 
   app "Zap.app"
 
